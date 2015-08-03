@@ -1,0 +1,1 @@
+To read CEL files, Oligo imports an R package that it can use to determine where the PM and MM probes are on the microarray. For instance, to read the CEL files in `demoData`, Oligo imports the AffyExonPDInfo information from http://bioconductor.org/packages/release/data/annotation/html/pd.huex.1.0.st.v2.html
